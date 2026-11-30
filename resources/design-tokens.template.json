@@ -1,0 +1,27 @@
+{
+  "specDoc": "docs/design-spec.md",
+  "spacingGridPx": 4,
+  "allowedSpacingPx": [0, 4, 8, 12, 16, 20, 24, 28, 32, 40, 48, 56, 64],
+  "allowedRadiusPx": [0, 4, 8, 12, 16, 20, 24, 999],
+  "minFontSizePx": 12,
+  "minHitTargetPx": 44,
+  "forbiddenChars": [],
+  "forbiddenCopy": [],
+  "cssPaths": ["src"],
+  "sourcePaths": ["src"],
+  "ignoreFiles": [],
+  "whitelistTag": "spec-whitelist",
+  "isolatedThemeScope": {
+    "enabled": false,
+    "cssFile": "",
+    "requiredSnippets": []
+  },
+  "auditBaseUrl": "http://127.0.0.1:4173",
+  "auditRoutes": ["/"],
+  "auditHeadingSelectors": [],
+  "auditViewports": [
+    { "name": "default", "width": 393, "height": 852 },
+    { "name": "compact", "width": 375, "height": 812 },
+    { "name": "narrow", "width": 320, "height": 700 }
+  ]
+}
